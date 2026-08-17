@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TakeHelp - Crowdfunding Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Help 4 Swat</h1>
+        <button onclick="showForm()">+ Create Project</button>
+    </header>
+
+    <div id="projectForm" class="form-popup">
+        <h2>New Project</h2>
+        <input type="text" id="title" placeholder="Project Title">
+        <textarea id="desc" placeholder="Project Description"></textarea>
+        <input type="number" id="goal" placeholder="Funding Goal Rs.">
+        <button onclick="addProject()">Submit Project</button>
+        <button onclick="hideForm()">Cancel</button>
+    </div>
+
+    <main id="projectsContainer">
+        <!-- Projects will show here -->
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
